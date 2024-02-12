@@ -35,4 +35,4 @@ Should there be the option to share listings with other accounts?
 
 Should the app handle any comms stuff or should it just put people in contact?
 
-(plus see chat history around [here](https://teams.microsoft.com/l/message/19:4c107ef3b9b443f3b48f498bbfdcbdd7@thread.v2/1707141370487?context=%7B%22contextType%22%3A%22chat%22%7DA))
+(plus see chat history around [here](https://teams.microsoft.com/l/message/19:4c107ef3b9b443f3b48f498bbfdcbdd7@thread.v2/1707141370487?context=%7B%22contextType%22%3A%22chat%22%7D)
